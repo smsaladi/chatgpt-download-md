@@ -1,0 +1,5 @@
+node_modules/
+test-output.md
+.DS_Store
+*.log
+.claude/
