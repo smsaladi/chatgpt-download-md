@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- Document/page shape with folded corner -->
+  <path d="M28 8h50l22 22v90a8 8 0 0 1-8 8H28a8 8 0 0 1-8-8V16a8 8 0 0 1 8-8z" fill="#10a37f"/>
+  <!-- Folded corner -->
+  <path d="M78 8v14a8 8 0 0 0 8 8h14z" fill="#0d8a6a"/>
+  <!-- Down arrow -->
+  <path d="M64 52v36" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M46 74l18 18 18-18" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
